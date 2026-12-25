@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Series | Name</title>
+		<link rel="icon" type="image/svg+xml" href="../../src/assets/svg/favicon.svg" />
+		<link rel="stylesheet" href="../../src/styles/global.css" />
+		<script type="module" src="../../src/components/header/app-header.js"></script>
+		<script type="module" src="../../src/components/rating/app-rating.js"></script>
+		<script type="module" src="../../src/scripts/series.js"></script>
+	</head>
+	<body>
+		<app-header></app-header>
+		<main id="main" class="page">
+			<section class="stack">
+				<h1 id="name" class="title large">Name</h1>
+				<div class="actions">
+					<app-rating id="rating" readonly></app-rating>
+					<p id="rating-text"></p>
+				</div>
+				<p id="description"></p>
+				<div class="actions">
+					<a id="watch" class="button primary"><app-icon name="play"></app-icon>Watch</a>
+					<button class="button secondary" type="button"><app-icon name="plus"></app-icon>Add to your list</button>
+				</div>
+				<div id="tags" class="actions"></div>
+				<dl class="details">
+					<dt>Episodes</dt>
+					<dd id="episode-count"></dd>
+					<dt>Studio</dt>
+					<dd id="studio"></dd>
+					<dt>Release</dt>
+					<dd id="release"></dd>
+				</dl>
+			</section>
+			<section class="stack">
+				<h2 class="title">Episodes</h2>
+				<div id="episodes" class="episodes"></div>
+			</section>
+			<section class="stack">
+				<div class="title-line">
+					<h2 class="title">0 reviews</h2>
+					<button class="button tertiary" type="button"><app-icon name="sort"></app-icon>Sort by</button>
+				</div>
+				<!-- For who is not signed in. For who is, hide it and show the form below -->
+				<div class="notice">
+					<h3 class="title">Account required</h3>
+					<p>You need to be logged in to an account to do this.</p>
+				</div>
+				<form class="feedback" method="post" hidden>
+					<img class="avatar" src="../assets/svg/avatar.svg" alt="" />
+					<div class="feedback-content">
+						<app-rating></app-rating>
+						<input class="line-input" name="title" placeholder="Write a title for the review" aria-label="Review title" required />
+						<input class="line-input" name="review" placeholder="Write a review" aria-label="Review" required />
+					</div>
+					<button class="button primary" type="submit">Send</button>
+				</form>
+				<article class="feedback">
+					<img class="avatar" src="../assets/svg/avatar.svg" alt="" />
+					<div class="feedback-content">
+						<div class="title-line">
+							<p><strong>Name</strong> • January 1st, 0000</p>
+							<button class="button tertiary" type="button" title="Options" aria-label="Options">
+								<app-icon name="options"></app-icon>
+							</button>
+						</div>
+						<app-rating value="3" readonly></app-rating>
+						<h3 class="title small">Review title</h3>
+						<p>Review</p>
+						<div class="actions">
+							<p>0 out of 0 people found this review helpful. Did you find this review helpful?</p>
+							<button class="button tertiary" type="button">Yes</button>
+							<button class="button tertiary" type="button">No</button>
+						</div>
+					</div>
+				</article>
+			</section>
+		</main>
+	</body>
+</html>

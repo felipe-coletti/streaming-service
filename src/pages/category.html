@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Category | Name</title>
+		<link rel="icon" type="image/svg+xml" href="../../src/assets/svg/favicon.svg" />
+		<link rel="stylesheet" href="../../src/styles/global.css" />
+		<script type="module" src="../../src/components/header/app-header.js"></script>
+		<script type="module" src="../../src/scripts/category.js"></script>
+	</head>
+	<body>
+		<app-header></app-header>
+		<main id="main" class="page">
+			<div class="title-line">
+				<h1 id="name" class="title">Category</h1>
+				<button class="button tertiary" type="button"><app-icon name="sort"></app-icon>Sort by</button>
+			</div>
+			<div id="works" class="works">
+				<div class="spinner" role="status" aria-label="Loading"></div>
+			</div>
+		</main>
+	</body>
+</html>

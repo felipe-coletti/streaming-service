@@ -1,0 +1,38 @@
+.episode-page {
+	display: grid;
+	grid-template-areas:
+		'watching episodes'
+		'comments episodes';
+	grid-template-columns: minmax(0, 1fr) 12rem;
+	grid-template-rows: auto 1fr;
+}
+
+.watching {
+	grid-area: watching;
+}
+
+.episode-list {
+	grid-area: episodes;
+}
+
+.comments {
+	grid-area: comments;
+}
+
+.card[aria-current] .title {
+	color: var(--highlight-color);
+}
+
+@media (max-width: 800px) {
+	.episode-page {
+		display: flex;
+		gap: 1.5rem;
+		padding: 0 0 1.5rem;
+	}
+
+	.watching .title,
+	.episode-list,
+	.comments {
+		padding-inline: 1.5rem;
+	}
+}
