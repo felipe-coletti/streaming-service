@@ -1,69 +1,36 @@
-# React + TypeScript + Vite
+# Streaming Service Template
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A template for the website of a video streaming service, made with HTML, CSS and JavaScript only.
 
-Currently, two official plugins are available:
+It covers the interface. Signing in, searching, sorting, saving to a list, reviewing and commenting are left for you to connect to your own server.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Running
 
-## Expanding the ESLint configuration
+There is nothing to install or build, but the pages need a local server: browsers block JavaScript modules in pages opened straight from the disk.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+git clone https://github.com/felipe-coletti/streaming-service
+cd streaming-service
+python3 -m http.server 8000
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Then open <http://localhost:8000>.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Making it yours
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- **Content:** the works, their episodes and the categories are in `src/data/works.json`. Images and videos can be files of the project, written from its root, or full addresses. To read from a server, change `loadWorks` in `src/scripts/works.js`.
+- **Colors:** they are variables at the top of `src/styles/global.css`.
+- **Name:** replace `Name` in `src/components/header/app-header.js`, in `404.html` and in the titles of the pages.
+- **Forms:** `src/scripts/account.js` is where the account pages would talk to your server.
+
+Any static hosting works. `404.html` expects the site to be at the root of its domain.
+
+## Decisions
+
+- **No dependencies:** a template is copied and kept for years, and whoever copies it would inherit every dependency to update. The components are Web Components, which browsers run as they are.
+- **One HTML file per page:** the browser does the navigation, so there is no router, and the hosting needs no configuration. The address says what to show, as in `series.html?id=1`.
+- **Nothing from other sites:** the icons and the placeholder images are in the project, so it works offline.
+
+## License
+
+[MIT](LICENSE). The icons are from [Phosphor](https://phosphoricons.com), also under the [MIT License](src/assets/licenses/phosphor.txt).
