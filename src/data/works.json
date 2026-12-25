@@ -1,0 +1,226 @@
+{
+	"featured": ["1", "2", "3", "4"],
+	"categories": [
+		{
+			"id": "new-releases",
+			"name": "New releases",
+			"works": ["1", "2", "3", "4", "5", "6", "7", "8"]
+		},
+		{
+			"id": "most-popular",
+			"name": "Most popular",
+			"works": ["8", "7", "6", "5", "4", "3", "2", "1"]
+		},
+		{
+			"id": "romance",
+			"name": "Romance",
+			"works": ["2", "4", "6", "8"]
+		}
+	],
+	"works": [
+		{
+			"id": "1",
+			"name": "Series 1",
+			"description": "Description",
+			"rating": 2,
+			"cover": "src/assets/svg/cover.svg",
+			"tags": ["Tag"],
+			"studio": "Studio",
+			"release": "0000",
+			"episodes": [
+				{
+					"id": "1",
+					"name": "Episode 1",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				},
+				{
+					"id": "2",
+					"name": "Episode 2",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				},
+				{
+					"id": "3",
+					"name": "Episode 3",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				}
+			]
+		},
+		{
+			"id": "2",
+			"name": "Series 2",
+			"description": "Description",
+			"rating": 3,
+			"cover": "src/assets/svg/cover.svg",
+			"tags": ["Tag"],
+			"studio": "Studio",
+			"release": "0000",
+			"episodes": [
+				{
+					"id": "1",
+					"name": "Episode 1",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				},
+				{
+					"id": "2",
+					"name": "Episode 2",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				},
+				{
+					"id": "3",
+					"name": "Episode 3",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				}
+			]
+		},
+		{
+			"id": "3",
+			"name": "Film 1",
+			"description": "Description",
+			"rating": 4,
+			"cover": "src/assets/svg/cover.svg",
+			"tags": ["Tag"],
+			"studio": "Studio",
+			"release": "0000",
+			"image": "src/assets/svg/still.svg",
+			"video": ""
+		},
+		{
+			"id": "4",
+			"name": "Series 3",
+			"description": "Description",
+			"rating": 5,
+			"cover": "src/assets/svg/cover.svg",
+			"tags": ["Tag"],
+			"studio": "Studio",
+			"release": "0000",
+			"episodes": [
+				{
+					"id": "1",
+					"name": "Episode 1",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				},
+				{
+					"id": "2",
+					"name": "Episode 2",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				},
+				{
+					"id": "3",
+					"name": "Episode 3",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				}
+			]
+		},
+		{
+			"id": "5",
+			"name": "Series 4",
+			"description": "Description",
+			"rating": 1,
+			"cover": "src/assets/svg/cover.svg",
+			"tags": ["Tag"],
+			"studio": "Studio",
+			"release": "0000",
+			"episodes": [
+				{
+					"id": "1",
+					"name": "Episode 1",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				},
+				{
+					"id": "2",
+					"name": "Episode 2",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				},
+				{
+					"id": "3",
+					"name": "Episode 3",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				}
+			]
+		},
+		{
+			"id": "6",
+			"name": "Film 2",
+			"description": "Description",
+			"rating": 2,
+			"cover": "src/assets/svg/cover.svg",
+			"tags": ["Tag"],
+			"studio": "Studio",
+			"release": "0000",
+			"image": "src/assets/svg/still.svg",
+			"video": ""
+		},
+		{
+			"id": "7",
+			"name": "Series 5",
+			"description": "Description",
+			"rating": 3,
+			"cover": "src/assets/svg/cover.svg",
+			"tags": ["Tag"],
+			"studio": "Studio",
+			"release": "0000",
+			"episodes": [
+				{
+					"id": "1",
+					"name": "Episode 1",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				},
+				{
+					"id": "2",
+					"name": "Episode 2",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				},
+				{
+					"id": "3",
+					"name": "Episode 3",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				}
+			]
+		},
+		{
+			"id": "8",
+			"name": "Series 6",
+			"description": "Description",
+			"rating": 4,
+			"cover": "src/assets/svg/cover.svg",
+			"tags": ["Tag"],
+			"studio": "Studio",
+			"release": "0000",
+			"episodes": [
+				{
+					"id": "1",
+					"name": "Episode 1",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				},
+				{
+					"id": "2",
+					"name": "Episode 2",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				},
+				{
+					"id": "3",
+					"name": "Episode 3",
+					"image": "src/assets/svg/still.svg",
+					"video": ""
+				}
+			]
+		}
+	]
+}

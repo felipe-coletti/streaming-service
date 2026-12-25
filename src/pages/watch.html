@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Watch | Name</title>
+		<link rel="icon" type="image/svg+xml" href="../../src/assets/svg/favicon.svg" />
+		<link rel="stylesheet" href="../../src/styles/global.css" />
+		<link rel="stylesheet" href="../../src/styles/watch.css" />
+		<script type="module" src="../../src/components/header/app-header.js"></script>
+		<script type="module" src="../../src/components/video-player/app-video-player.js"></script>
+		<script type="module" src="../../src/scripts/watch.js"></script>
+	</head>
+	<body>
+		<app-header></app-header>
+		<main id="main" class="page watch-page">
+			<section class="stack watching">
+				<app-video-player id="player"></app-video-player>
+				<h1 class="title"><a id="work" class="link"></a> <span id="name"></span></h1>
+			</section>
+			<section id="episode-list" class="stack episode-list">
+				<h2 class="title">Episodes</h2>
+				<div id="episodes" class="stack"></div>
+			</section>
+			<section class="stack comments">
+				<div class="title-line">
+					<h2 class="title">0 comments</h2>
+					<button class="button tertiary" type="button"><app-icon name="sort"></app-icon>Sort by</button>
+				</div>
+				<!-- For who is not signed in. For who is, hide it and show the form below -->
+				<div class="notice">
+					<h3 class="title">Account required</h3>
+					<p>You need to be logged in to an account to do this.</p>
+				</div>
+				<form class="feedback" method="post" hidden>
+					<img class="avatar" src="../assets/svg/avatar.svg" alt="" />
+					<div class="feedback-content">
+						<input class="line-input" name="comment" placeholder="Write a comment" aria-label="Comment" required />
+					</div>
+					<button class="button primary" type="submit">Send</button>
+				</form>
+				<article class="feedback">
+					<img class="avatar" src="../assets/svg/avatar.svg" alt="" />
+					<div class="feedback-content">
+						<div class="title-line">
+							<p><strong>Name</strong> • 0 seconds ago</p>
+							<button class="button tertiary" type="button" title="Options" aria-label="Options">
+								<app-icon name="options"></app-icon>
+							</button>
+						</div>
+						<p>Comment</p>
+						<div class="actions">
+							<button class="button tertiary" type="button" aria-label="Like"><app-icon name="heart"></app-icon>0</button>
+							<button class="button tertiary" type="button"><app-icon name="reply"></app-icon>Reply</button>
+						</div>
+						<div class="actions">
+							<button class="button tertiary" type="button">View 0 replies<app-icon name="caret-down"></app-icon></button>
+						</div>
+					</div>
+				</article>
+			</section>
+		</main>
+	</body>
+</html>

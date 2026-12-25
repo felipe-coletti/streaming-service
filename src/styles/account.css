@@ -1,0 +1,58 @@
+body {
+	display: grid;
+	place-items: center;
+}
+
+.account {
+	border: 1px solid var(--border-color);
+	border-radius: 0.75rem;
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+	max-width: 25rem;
+	padding: 1.5rem;
+	text-align: center;
+	width: 100%;
+}
+
+.account .stack {
+	gap: 1rem;
+}
+
+.field {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	text-align: start;
+}
+
+.field label {
+	color: var(--primary-text-color);
+	font-size: 1rem;
+}
+
+.field input {
+	background: none;
+	border: 1px solid var(--border-color);
+	border-radius: 0.5rem;
+	color: var(--primary-text-color);
+	padding: 0.5rem 1rem;
+}
+
+.start {
+	text-align: start;
+}
+
+#message {
+	color: var(--highlight-color);
+}
+
+@media (max-width: 480px) {
+	body {
+		place-items: start stretch;
+	}
+
+	.account {
+		border: none;
+	}
+}
