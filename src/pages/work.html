@@ -3,12 +3,12 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Series | Name</title>
+		<title>Work | Name</title>
 		<link rel="icon" type="image/svg+xml" href="../../src/assets/svg/favicon.svg" />
 		<link rel="stylesheet" href="../../src/styles/global.css" />
 		<script type="module" src="../../src/components/header/app-header.js"></script>
 		<script type="module" src="../../src/components/rating/app-rating.js"></script>
-		<script type="module" src="../../src/scripts/series.js"></script>
+		<script type="module" src="../../src/scripts/work.js"></script>
 	</head>
 	<body>
 		<app-header></app-header>
@@ -26,15 +26,15 @@
 				</div>
 				<div id="tags" class="actions"></div>
 				<dl class="details">
-					<dt>Episodes</dt>
-					<dd id="episode-count"></dd>
+					<dt class="series-only">Episodes</dt>
+					<dd id="episode-count" class="series-only"></dd>
 					<dt>Studio</dt>
 					<dd id="studio"></dd>
 					<dt>Release</dt>
 					<dd id="release"></dd>
 				</dl>
 			</section>
-			<section class="stack">
+			<section class="stack series-only">
 				<h2 class="title">Episodes</h2>
 				<div id="episodes" class="episodes"></div>
 			</section>

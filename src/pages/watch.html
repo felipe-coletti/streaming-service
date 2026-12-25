@@ -3,22 +3,22 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Episode | Name</title>
+		<title>Watch | Name</title>
 		<link rel="icon" type="image/svg+xml" href="../../src/assets/svg/favicon.svg" />
 		<link rel="stylesheet" href="../../src/styles/global.css" />
-		<link rel="stylesheet" href="../../src/styles/episode.css" />
+		<link rel="stylesheet" href="../../src/styles/watch.css" />
 		<script type="module" src="../../src/components/header/app-header.js"></script>
 		<script type="module" src="../../src/components/video-player/app-video-player.js"></script>
-		<script type="module" src="../../src/scripts/episode.js"></script>
+		<script type="module" src="../../src/scripts/watch.js"></script>
 	</head>
 	<body>
 		<app-header></app-header>
-		<main id="main" class="page episode-page">
+		<main id="main" class="page watch-page">
 			<section class="stack watching">
 				<app-video-player id="player"></app-video-player>
-				<h1 class="title"><a id="series" class="link"></a> <span id="name"></span></h1>
+				<h1 class="title"><a id="work" class="link"></a> <span id="name"></span></h1>
 			</section>
-			<section class="stack episode-list">
+			<section id="episode-list" class="stack episode-list">
 				<h2 class="title">Episodes</h2>
 				<div id="episodes" class="stack"></div>
 			</section>

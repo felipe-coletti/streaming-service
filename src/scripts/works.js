@@ -21,6 +21,16 @@ const pageAddress = (page, params) => new URL(`${page}.html?${new URLSearchParam
 
 export const categoryAddress = category => pageAddress('category', { id: category.id })
 
-export const seriesAddress = work => pageAddress('series', { id: work.id })
+export const workAddress = work => pageAddress('work', { id: work.id })
 
-export const episodeAddress = (work, episode) => pageAddress('episode', { series: work.id, episode: episode.id })
+/** A film has a video of its own, and a series has episodes. */
+export const isFilm = work => !work.episodes
+
+export const episodeAddress = (work, episode) => pageAddress('watch', { work: work.id, episode: episode.id })
+
+/** Where to start watching a work, or `undefined` for a series without episodes yet. */
+export function watchAddress(work) {
+	if (isFilm(work)) return pageAddress('watch', { work: work.id })
+
+	return work.episodes.length > 0 ? episodeAddress(work, work.episodes[0]) : undefined
+}

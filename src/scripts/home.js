@@ -1,11 +1,9 @@
 import '../components/carousel/app-carousel.js'
 import '../components/row/app-row.js'
 import { createElement, createIcon, createWorkCard, showMessage } from './elements.js'
-import { categoryAddress, episodeAddress, findWorks, loadWorks, resolveAddress, seriesAddress } from './works.js'
+import { categoryAddress, findWorks, loadWorks, resolveAddress, watchAddress, workAddress } from './works.js'
 
 function createSlide(work) {
-	const [firstEpisode] = work.episodes
-
 	return createElement(
 		'section',
 		{ className: 'slide' },
@@ -17,7 +15,7 @@ function createSlide(work) {
 			{ className: 'actions' },
 			createElement(
 				'a',
-				{ className: 'button primary', href: firstEpisode ? episodeAddress(work, firstEpisode) : seriesAddress(work) },
+				{ className: 'button primary', href: watchAddress(work) ?? workAddress(work) },
 				createIcon('play'),
 				'Watch'
 			),

@@ -1,4 +1,4 @@
-import { episodeAddress, resolveAddress, seriesAddress } from './works.js'
+import { episodeAddress, resolveAddress, workAddress } from './works.js'
 
 /** Creates an element with its properties and children. Text children are never read as HTML. */
 export function createElement(name, properties = {}, ...children) {
@@ -25,7 +25,7 @@ const createCard = (className, href, image, name) =>
 		createElement('h3', { className: 'title small', textContent: name })
 	)
 
-export const createWorkCard = work => createCard('work', seriesAddress(work), work.cover, work.name)
+export const createWorkCard = work => createCard('work', workAddress(work), work.cover, work.name)
 
 export const createEpisodeCard = (work, episode) =>
 	createCard('episode', episodeAddress(work, episode), episode.image, episode.name)

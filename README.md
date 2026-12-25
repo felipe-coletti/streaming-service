@@ -18,7 +18,7 @@ Then open <http://localhost:8000>.
 
 ## Making it yours
 
-- **Content:** the works, their episodes and the categories are in `src/data/works.json`. Images and videos can be files of the project, written from its root, or full addresses. To read from a server, change `loadWorks` in `src/scripts/works.js`.
+- **Content:** the works and the categories are in `src/data/works.json`. A series has `episodes`, and a film has its own `image` and `video` instead. Images and videos can be files of the project, written from its root, or full addresses. To read from a server, change `loadWorks` in `src/scripts/works.js`.
 - **Colors:** they are variables at the top of `src/styles/global.css`.
 - **Name:** replace `Name` in `src/components/header/app-header.js`, in `404.html` and in the titles of the pages.
 - **Forms:** `src/scripts/account.js` is where the account pages would talk to your server.
@@ -28,7 +28,7 @@ Any static hosting works. `404.html` expects the site to be at the root of its d
 ## Decisions
 
 - **No dependencies:** a template is copied and kept for years, and whoever copies it would inherit every dependency to update. The components are Web Components, which browsers run as they are.
-- **One HTML file per page:** the browser does the navigation, so there is no router, and the hosting needs no configuration. The address says what to show, as in `series.html?id=1`.
+- **One HTML file per page:** the browser does the navigation, so there is no router, and the hosting needs no configuration. The address says what to show, as in `work.html?id=1`.
 - **Nothing from other sites:** the icons and the placeholder images are in the project, so it works offline.
 
 ## License
