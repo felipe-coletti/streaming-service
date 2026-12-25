@@ -23,7 +23,9 @@ Then open <http://localhost:8000>.
 - **Name:** replace `Name` in `src/components/header/app-header.js`, in `404.html` and in the titles of the pages.
 - **Forms:** `src/scripts/account.js` is where the account pages would talk to your server.
 
-Any static hosting works. `404.html` expects the site to be at the root of its domain.
+## Hosting
+
+Any static hosting works, GitHub Pages included. The pages find each other from wherever the site is, except for `404.html`: it appears at any address, so it needs to know where the site starts. Set that in its `<base>`: the name of the repository between slashes for a project on GitHub Pages, or `/` for a site at the root of its domain.
 
 ## Decisions
 
